@@ -1,0 +1,4 @@
+*.rbxl.lock
+*.rbxlx.lock
+Thumbs.db
+.DS_Store
